@@ -1,0 +1,6 @@
+{
+  "name": "PLCC Overflow",
+  "description": "Member-facing capacity extension of PLCC Ka Link — Same Church. Same Prayer. More Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
